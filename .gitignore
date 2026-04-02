@@ -1,0 +1,40 @@
+# Dependencies
+node_modules/
+.pnp
+.pnp.*
+.yarn/*
+
+# Testing
+coverage/
+
+# Next.js
+.next/
+out/
+
+# Production
+build/
+
+# Misc
+.DS_Store
+*.pem
+*.log
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Vercel
+.vercel
+
+# IDEs
+.vscode/
+.idea/
+
+# SkillSprint specific
+Codezetsu/frontend/node_modules/
+Codezetsu/frontend/.next/
+Codezetsu/frontend/out/
+Codezetsu/frontend/build/
+Codezetsu/frontend/.env*
+Codezetsu/frontend/.vercel
